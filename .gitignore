@@ -1,4 +1,43 @@
+# ===========================================
+# ARCHIVOS DE AMBIENTE (SENSIBLES)
+# ===========================================
+# Nunca versionar archivos con credenciales reales
 .env
+.env.local
+.env.dev
+.env.prod
+.env.backup.*
+
+# Los archivos .example son plantillas sin credenciales reales
+# y SÍ se versionan para documentación
+
+# ===========================================
+# DATOS LOCALES DE DOCKER
+# ===========================================
 db_data/
+
+# ===========================================
+# WORDPRESS CORE (NO VERSIONAMOS)
+# ===========================================
 wp-content/themes/twentytwentyfour
 wp-content/themes/twentytwentythree
+wp-content/plugins/akismet
+wp-content/plugins/hello.php
+
+# ===========================================
+# ARCHIVOS TEMPORALES Y LOGS
+# ===========================================
+*.log
+*.sql
+*.sql.gz
+wp-content/debug.log
+wp-content/cache/
+wp-content/upgrade/
+wp-content/uploads/cache/
+
+# ===========================================
+# SISTEMAS OPERATIVOS
+# ===========================================
+.DS_Store
+Thumbs.db
+desktop.ini
